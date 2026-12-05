@@ -144,13 +144,13 @@ Response shape with placeholder values — field names follow the API reference.
 |---|---|---|
 | `name` | string |  |
 | `avatar` | string |  |
-| `website` | object |  |
+| `website` | null |  |
 | `pin_count` | integer |  |
 | `created_at` | string |  |
 | `board_count` | integer |  |
-| `description` | object |  |
+| `description` | null |  |
 | `is_verified` | boolean |  |
-| `profile_cover` | object |  |
+| `profile_cover` | null |  |
 | `follower_count` | integer |  |
 | `domain_verified` | boolean |  |
 
